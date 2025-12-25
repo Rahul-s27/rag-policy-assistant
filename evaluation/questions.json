@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "question": "What is the refund period for returned products?",
+    "expected_behavior": "answerable"
+  },
+  {
+    "id": 2,
+    "question": "How long does it take to process a refund after inspection?",
+    "expected_behavior": "answerable"
+  },
+  {
+    "id": 3,
+    "question": "Is international shipping available and is it free?",
+    "expected_behavior": "partial"
+  },
+  {
+    "id": 4,
+    "question": "Can an order be cancelled after it has been shipped?",
+    "expected_behavior": "answerable"
+  },
+  {
+    "id": 5,
+    "question": "Who is the CEO of the company?",
+    "expected_behavior": "unanswerable"
+  }
+]
